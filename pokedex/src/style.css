@@ -41,7 +41,7 @@ img {
 .main {
     display: flex;
     gap: 15rem;
-    max-height: 100vh;
+    height: 100vh;
 }
 
 .pokemon-list {
@@ -61,6 +61,7 @@ img {
     font-weight: bold;
     justify-content: space-between;
     margin: 2rem;
+
 }
 
 

@@ -79,13 +79,19 @@ img {
 
 
 
-.pokemon-details-types{
+.pokemon-details-types-img{
     display: flex;
     gap: 5rem;
 }
 
-.pokemon-details-types img{
+.pokemon-details-types-img img{
     width: 5rem;
+}
+
+.pokemon-details-types{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
 }
 
 
@@ -117,17 +123,7 @@ img {
     text-align: center;
 }
 
-/* Types: réduits et wrap si nécessaire pour rester dans la page */
-.pokemon-details-types {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
-}
 
-.pokemon-details-types img{
-    width: 3.5rem;
-    height: auto;
-}
 
 .search-bar {
     display: flex;

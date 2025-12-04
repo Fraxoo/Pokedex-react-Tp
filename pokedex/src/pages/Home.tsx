@@ -21,9 +21,9 @@ export default function Home() {
         setSearchValue(e.target.value)
     }
 
-    console.log(result);
 
     useEffect(() => {
+        setError("")
         if (searchValue === "") {
             setResult(null);
             return;
@@ -41,7 +41,7 @@ export default function Home() {
     }, [searchValue])
 
     console.log(error);
-    
+
 
 
     useEffect(() => {
@@ -70,7 +70,7 @@ export default function Home() {
 
     useEffect(() => {
 
-        if(!selectedPokemon){
+        if (!selectedPokemon) {
             return
         }
         setLoading(false)
